@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide explains explains how to retrieve a post by its ID using the JSONPlaceholder API.
+This guide explains how to retrieve a post by its ID using the JSONPlaceholder API.
 
 ## Base URL
 
@@ -19,6 +19,20 @@ Retrieves a post by its ID.
 | Parameter | Type | Required | Description |
 | ----------|------|----------| ------------|
 | id | integer | Yes | The ID of the post to retrieve. |
+
+## Request Headers
+
+| Header | Value | Description |
+|---|---|---|
+| Accept | application/json | Specifies JSON as the preferred response format. |
+
+## Request Example
+
+To retrieve the post with ID `1`, run the following command in your terminal:
+
+```bash
+Curl -i -H 'Accept: application/json' https://jsonplaceholder.typicode.com/posts/1
+```  
 
 ## Example Response
 
