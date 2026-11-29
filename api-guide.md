@@ -31,8 +31,13 @@ Retrieves a post by its ID.
 To retrieve the post with ID `1`, run the following command in your terminal:
 
 ```bash
-Curl -i -H 'Accept: application/json' https://jsonplaceholder.typicode.com/posts/1
+curl -i -H 'Accept: application/json' https://jsonplaceholder.typicode.com/posts/1
 ```  
+
+### Command Options
+
+- `-i`: Includes HTTP response headers in the output.
+- `-H`: Specifies an HTTP request header.
 
 ## Example Response
 
@@ -55,6 +60,12 @@ The following example illustrates the response structure for GET /posts/1. The s
 | id | integer | The ID of the post. |
 | title | string | The title of the post. |
 | body | string | The content of the post. |
+
+## Response Headers
+
+| Header | Example Value | Description |
+| --- | --- | ---|
+| Content-Type | application/json; charset=utf-8 | Indicates the response format and character encoding. |
 
 ## Response Status Codes
 
